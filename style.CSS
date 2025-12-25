@@ -1,0 +1,52 @@
+/* 1. reset */
+* { 
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+
+
+/* 2. body */
+body {font-family: Arial, Helvetica, sans-serif;}
+
+#Mewings {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    
+}
+
+.admins {
+    text-align: center;
+    margin-top: -35px;
+    margin-bottom: -35px;
+    color: red;
+    
+}
+
+.logo {
+    position: relative; 
+    left: 850px;
+    top: 50px;
+
+}
+
+.link {
+    position: relative;
+    top: -170px;
+    left: 400px;
+    display: inline-block;
+    text-decoration: none;
+    background-color: blue;
+    color: white;
+    padding: 20px 20px;
+
+}
+
+.ck {
+    position: relative;
+    left: 435px;
+    top: -270px;
+
+}
